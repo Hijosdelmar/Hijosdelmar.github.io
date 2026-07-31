@@ -9,3 +9,6 @@ Sitio oficial de Hijos del Mar en GitHub Pages.
 - `CNAME`: conexión con `hijosdelmar.com.ar`.
 
 Para actualizar precios, editar el bloque `MENU_DATA` al final de `carta.html`.
+
+- `logo-hijos-del-mar.webp`: logo oficial.
+- `favicon.png`: ícono del sitio.
