@@ -4,9 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#082f49">
-  <meta name="description" content="Hijos del Mar · Bar de playa en San Antonio. Sabores frente al mar.">
+  <meta name="description" content="Hijos del Mar · Bar de playa en Balneario San Antonio, Miramar. Desayunos, almuerzos y meriendas frente al mar.">
   <title>Hijos del Mar · San Antonio</title>
   <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -16,24 +18,24 @@
       <span>HIJOS DEL MAR</span>
     </a>
     <nav class="desktop-nav" aria-label="Navegación principal">
-      <a href="#inicio">Inicio</a>
       <a href="#esencia">Nuestra esencia</a>
+      <a href="#lugar">El lugar</a>
       <a href="carta.html">Nuestra cocina</a>
+      <a href="#visitanos">Visitanos</a>
     </nav>
     <a class="nav-cta" href="carta.html">Ver carta</a>
   </header>
 
   <main>
     <section class="hero" id="inicio">
-      <div class="hero-overlay"></div>
       <div class="hero-content">
         <div class="hero-logo"><img src="logo-hijos-del-mar.webp" alt="Hijos del Mar · Bar de Playa en San Antonio"></div>
-        <p class="eyebrow">Bar de playa · San Antonio</p>
+        <p class="eyebrow">Bar de playa · San Antonio · Miramar</p>
         <h1>Sabores frente al mar</h1>
-        <p class="hero-copy">Una mesa, el fuego encendido y el mar acompañando cada encuentro.</p>
+        <p class="hero-copy">Una mesa, buena comida y el mar acompañando cada encuentro.</p>
         <div class="hero-actions">
           <a class="button primary" href="carta.html">Ver nuestra cocina</a>
-          <a class="button ghost" href="#esencia">Conocernos</a>
+          <a class="button ghost" href="#visitanos">Cómo llegar</a>
         </div>
       </div>
       <a class="scroll-cue" href="#esencia" aria-label="Ir a la siguiente sección">⌄</a>
@@ -44,15 +46,26 @@
         <span class="script">Bienvenidos</span>
         <h2>Hay lugares que se visitan. Y hay lugares que se sienten.</h2>
         <p>No creemos que un restaurante sea solamente un lugar para comer. Creemos en las sobremesas largas, en las charlas sin reloj y en el mar como parte de cada encuentro.</p>
+        <p>Estrenamos casa en Balneario San Antonio, con la misma atención de siempre.</p>
         <p class="strong">Bienvenidos a Hijos del Mar.</p>
       </div>
-      <div class="story-card" aria-hidden="true">
-        <div class="sun"></div>
-        <div class="horizon"></div>
-        <div class="wave wave-one"></div>
-        <div class="wave wave-two"></div>
-        <div class="fire">✦</div>
-        <p>Mar · fuego · encuentros</p>
+      <figure class="story-photo">
+        <img src="img/ventana.webp" alt="Mesa junto a la ventana con vista al mar" loading="lazy">
+      </figure>
+    </section>
+
+    <section class="place-gallery" id="lugar" aria-label="El lugar">
+      <div class="section-heading">
+        <span>El lugar</span>
+        <h2>Desayuná, almorzá y merendá frente al mar</h2>
+      </div>
+      <div class="gallery">
+        <figure><img src="img/deck.webp" alt="Deck con mesas frente a la playa" loading="lazy"><figcaption>El deck</figcaption></figure>
+        <figure><img src="img/salon.webp" alt="Salón con lámparas de mimbre" loading="lazy"><figcaption>Adentro</figcaption></figure>
+        <figure><img src="img/picada.webp" alt="Tabla de fiambres y quesos" loading="lazy"><figcaption>Para compartir</figcaption></figure>
+        <figure><img src="img/torta.webp" alt="Cheesecake de frutilla" loading="lazy"><figcaption>Tortas caseras</figcaption></figure>
+        <figure><img src="img/playa.webp" alt="La playa de San Antonio" loading="lazy"><figcaption>A pasos de la playa</figcaption></figure>
+        <figure><img src="img/cartel.webp" alt="Cartel de bienvenida camino a la playa" loading="lazy"><figcaption>Bienvenidos</figcaption></figure>
       </div>
     </section>
 
@@ -69,12 +82,38 @@
       </div>
       <a class="button primary dark" href="carta.html">Conocer la carta completa</a>
     </section>
+
+    <section class="visit" id="visitanos">
+      <div class="visit-inner">
+        <div class="visit-info">
+          <span class="script light">Visitanos</span>
+          <h2>Te esperamos frente al mar</h2>
+          <dl>
+            <div><dt>Dónde</dt><dd>Balneario San Antonio<br>Miramar, Buenos Aires</dd></div>
+            <div><dt>Cuándo</dt><dd>Sábados y domingos<br>Desayunos, almuerzos y meriendas</dd></div>
+            <div><dt>Reservas y consultas</dt><dd><a href="https://wa.me/542291517765" target="_blank" rel="noopener">2291 51-7765</a></dd></div>
+          </dl>
+          <div class="visit-actions">
+            <a class="button wa" href="https://wa.me/542291517765" target="_blank" rel="noopener">Escribinos por WhatsApp</a>
+            <a class="button ghost" href="https://www.instagram.com/hijosdelmar_hdm/" target="_blank" rel="noopener">@hijosdelmar_hdm</a>
+          </div>
+        </div>
+        <div class="map">
+          <iframe title="Mapa: Balneario San Antonio, Miramar" src="https://www.google.com/maps?q=Balneario+San+Antonio,+Miramar,+Buenos+Aires&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Balneario+San+Antonio+Miramar" target="_blank" rel="noopener">Abrir en Google Maps →</a>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer>
     <div class="footer-brand"><img class="footer-logo" src="logo-hijos-del-mar.webp" alt=""><strong>HIJOS DEL MAR</strong></div>
-    <p>Bar de playa · San Antonio</p>
-    <a href="carta.html">Nuestra Cocina</a>
+    <p>Bar de playa · Balneario San Antonio · Miramar</p>
+    <div class="footer-links">
+      <a href="carta.html">Nuestra cocina</a>
+      <a href="https://wa.me/542291517765" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="https://www.instagram.com/hijosdelmar_hdm/" target="_blank" rel="noopener">Instagram</a>
+    </div>
     <small>© 2026 Hijos del Mar</small>
   </footer>
 </body>

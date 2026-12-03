@@ -3,24 +3,91 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#082f49">
+<meta name="theme-color" content="#f6ecdb">
 <title>Nuestra Cocina · Hijos del Mar</title>
 <link rel="icon" href="favicon.png" type="image/png">
-<meta name="description" content="Carta digital de Hijos del Mar, Bar de Playa en San Antonio.">
+<meta name="description" content="Carta digital de Hijos del Mar, bar de playa en Balneario San Antonio, Miramar.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
 <style>
-:root{--navy:#082f49;--sea:#3aa6b9;--sand:#f3d6a4;--paper:#fffaf1;--ink:#173443;--red:#a13f29;--border:#dcc9aa;--shadow:0 12px 32px rgba(8,47,73,.12)}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:linear-gradient(180deg,#eee1ca,#fbf6ed);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",sans-serif}header{padding:24px 18px 22px;text-align:center;background:radial-gradient(circle at 10% 20%,rgba(255,255,255,.75),transparent 28%),linear-gradient(135deg,#f6e9d3,#fffaf2);border-bottom:1px solid var(--border)}.back{display:inline-block;color:var(--navy);text-decoration:none;font-weight:800;font-size:13px;margin-bottom:14px}.logo{width:min(270px,72vw);margin:auto}.logo img{display:block;width:100%;height:auto;border-radius:22px;box-shadow:var(--shadow);border:5px solid white}.title{margin:15px 0 2px;color:var(--red);font-family:Georgia,serif;font-size:clamp(38px,8vw,62px);letter-spacing:.03em}.sub{font-family:Georgia,serif;font-style:italic;color:var(--navy);font-size:21px}.place{margin-top:8px;font-size:12px;text-transform:uppercase;letter-spacing:.18em;color:#60717c}nav{position:sticky;top:0;z-index:10;background:rgba(255,250,241,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--border);overflow:auto;white-space:nowrap;padding:10px 12px}nav a{display:inline-block;text-decoration:none;color:var(--navy);font-weight:800;font-size:12px;padding:8px 11px;border-radius:999px;background:#edf2f7;margin-right:6px}.wrap{max-width:1080px;margin:auto;padding:22px 14px 70px}.toolbar{margin-bottom:16px}input{width:100%;padding:14px 16px;border:1px solid var(--border);border-radius:14px;background:white;font-size:16px}.notice{background:#fff3cd;border:1px solid #ead38c;padding:11px 13px;border-radius:12px;font-size:14px;margin-bottom:18px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.menu-section{background:var(--paper);border:1px solid var(--border);border-radius:20px;padding:18px;box-shadow:var(--shadow)}h2{margin:0 0 5px;color:white;background:var(--navy);padding:9px 14px;border-radius:10px;font-size:18px;text-transform:uppercase;letter-spacing:.04em;display:inline-block}.note{font-size:12px;color:var(--red);font-weight:850;text-transform:uppercase;letter-spacing:.08em;margin:6px 0 11px}.item{padding:12px 0;border-bottom:1px dashed #d9c8ad}.item:last-child{border-bottom:none}.row{display:flex;gap:12px;align-items:flex-start;justify-content:space-between}.name{font-weight:850;line-height:1.25}.price{font-weight:900;color:var(--red);white-space:nowrap;font-variant-numeric:tabular-nums}.desc{font-size:13px;line-height:1.45;color:#596473;margin-top:4px;max-width:86%}.no-results{grid-column:1/-1;text-align:center;padding:44px;background:white;border-radius:18px}footer{text-align:center;padding:30px 16px;color:#617084;font-size:13px}.home-link{display:inline-block;margin-top:10px;color:var(--navy);font-weight:800;text-decoration:none}@media(max-width:720px){.grid{grid-template-columns:1fr}.menu-section{padding:16px}.logo{width:min(230px,72vw)}}@media print{nav,.toolbar,.notice,.back,.home-link{display:none}body{background:white}.menu-section{box-shadow:none;break-inside:avoid}}
+:root{--navy:#0b3a52;--sea:#2f9aae;--sand:#f3e3c7;--cream:#fbf5ea;--card:#fffdf8;--ink:#1d3542;--muted:#66747c;--red:#b4492f;--line:#e6d6bb;--shadow:0 10px 28px rgba(11,58,82,.10)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+header{display:flex;align-items:center;gap:14px;max-width:1080px;margin:auto;padding:16px 16px 14px}
+.logo{width:68px;height:68px;flex:none;border-radius:50%;background:#fff;box-shadow:var(--shadow);overflow:hidden;display:block}
+.logo img{width:100%;height:100%;object-fit:cover;display:block}
+.head-txt{min-width:0}
+.title{margin:0;font-family:"DM Serif Display",Georgia,serif;font-weight:400;color:var(--navy);font-size:clamp(28px,6vw,40px);line-height:1}
+.title em{color:var(--red)}
+.place{margin-top:5px;font-size:11px;text-transform:uppercase;letter-spacing:.16em;color:var(--muted)}
+.back{margin-left:auto;align-self:flex-start;font-size:12px;font-weight:700;text-decoration:none;color:var(--navy);border:1px solid var(--line);border-radius:999px;padding:7px 12px;white-space:nowrap;background:var(--card)}
+nav{position:sticky;top:0;z-index:10;background:rgba(251,245,234,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-block:1px solid var(--line)}
+.tabs{max-width:1080px;margin:auto;display:flex;gap:6px;overflow-x:auto;padding:10px 14px;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tabs a{flex:none;text-decoration:none;color:var(--navy);font-weight:700;font-size:13px;padding:8px 13px;border-radius:999px;background:var(--sand);transition:background .2s,color .2s}
+.tabs a.on{background:var(--navy);color:#fff}
+.wrap{max-width:1080px;margin:auto;padding:16px 14px 40px}
+.search{position:relative;margin-bottom:16px}
+.search input{width:100%;padding:13px 16px 13px 42px;border:1px solid var(--line);border-radius:14px;background:var(--card);font:inherit;font-size:16px;color:var(--ink)}
+.search input:focus{outline:2px solid var(--sea);outline-offset:1px}
+.search svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);width:18px;height:18px;stroke:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}
+.menu-section{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px 18px 6px;box-shadow:var(--shadow)}
+h2{margin:0;font-family:"DM Serif Display",Georgia,serif;font-weight:400;color:var(--navy);font-size:27px;line-height:1.1}
+.note{font-size:12px;color:var(--sea);font-weight:700;text-transform:uppercase;letter-spacing:.1em;margin-top:4px}
+.items{margin-top:8px}
+.item{display:flex;gap:13px;align-items:center;padding:12px 0;border-top:1px dashed var(--line)}
+.item:first-child{border-top:none}
+.thumb{flex:none;width:74px;height:74px;border-radius:14px;overflow:hidden;border:0;padding:0;background:var(--sand);cursor:zoom-in;box-shadow:0 4px 12px rgba(11,58,82,.12)}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.info{flex:1;min-width:0}
+.row{display:flex;gap:10px;align-items:baseline;justify-content:space-between}
+.name{font-weight:700;font-size:16px;line-height:1.25}
+.price{font-weight:700;color:var(--red);white-space:nowrap;font-variant-numeric:tabular-nums}
+.desc{font-size:13.5px;line-height:1.45;color:var(--muted);margin-top:3px}
+.no-results{grid-column:1/-1;text-align:center;padding:44px;background:var(--card);border-radius:18px;border:1px solid var(--line)}
+footer{max-width:1080px;margin:auto;text-align:center;padding:10px 16px 40px;color:var(--muted);font-size:13px;line-height:1.6}
+.fine{font-size:12px;opacity:.9}
+.contact{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:18px 0 14px}
+.contact a{display:inline-flex;align-items:center;gap:7px;text-decoration:none;font-weight:700;font-size:14px;color:#fff;background:var(--navy);padding:11px 16px;border-radius:999px}
+.contact a.wa{background:#1f8f5f}
+.contact svg{width:17px;height:17px;fill:currentColor}
+dialog{border:0;padding:0;background:transparent;max-width:min(92vw,720px);width:100%}
+dialog::backdrop{background:rgba(6,25,36,.82)}
+dialog figure{margin:0;background:var(--card);border-radius:20px;overflow:hidden}
+dialog img{display:block;width:100%;max-height:72vh;object-fit:cover}
+dialog figcaption{padding:14px 18px 16px}
+dialog figcaption small{display:block;color:var(--muted);font-size:11px;margin-top:6px}
+.close{position:absolute;top:10px;right:10px;width:38px;height:38px;border-radius:50%;border:0;background:rgba(255,255,255,.92);font-size:22px;line-height:1;cursor:pointer;color:var(--navy)}
+@media(max-width:720px){.grid{grid-template-columns:1fr}.menu-section{padding:16px 16px 4px}.thumb{width:68px;height:68px}}
+@media(max-width:380px){.back{display:none}}
+@media print{nav,.search,.back,.contact,.thumb{display:none}body{background:#fff}.menu-section{box-shadow:none;break-inside:avoid}}
 </style>
 </head>
 <body>
 <header>
-<a class="back" href="index.html">← Volver al inicio</a>
-<div class="logo"><img src="logo-hijos-del-mar.webp" alt="Hijos del Mar · Bar de Playa en San Antonio"></div>
-<h1 class="title">NUESTRA COCINA</h1><div class="sub">Hijos del Mar</div><div class="place">Bar de playa · San Antonio</div>
+<a class="logo" href="index.html" aria-label="Volver al inicio"><img src="logo-hijos-del-mar.webp" alt="Hijos del Mar"></a>
+<div class="head-txt"><h1 class="title">Nuestra <em>cocina</em></h1><div class="place">Bar de playa · San Antonio · Miramar</div></div>
+<a class="back" href="index.html">← Inicio</a>
 </header>
-<nav id="nav"></nav>
-<main class="wrap"><div class="toolbar"><input id="buscar" type="search" placeholder="Buscar plato o bebida…" aria-label="Buscar en la carta"></div><div class="notice">Los precios pueden modificarse sin previo aviso. Consultá al personal ante cualquier duda.</div><div class="grid" id="menu"></div></main>
-<footer>Hijos del Mar · San Antonio<br><a class="home-link" href="index.html">Volver a la página principal</a></footer>
+<nav aria-label="Categorías"><div class="tabs" id="nav"></div></nav>
+<main class="wrap">
+<div class="search"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="buscar" type="search" placeholder="Buscar plato o bebida…" aria-label="Buscar en la carta"></div>
+<div class="grid" id="menu"></div>
+</main>
+<footer>
+<div class="contact">
+<a class="wa" href="https://wa.me/542291517765" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.5 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.6-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.6 2 1.1 1 2 1.3 2.3 1.4.3.1.4.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l2 .9c.3.1.4.2.5.3.1.2.1.7-.1 1.2Z"/></svg>WhatsApp</a>
+<a href="https://www.instagram.com/hijosdelmar_hdm/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10Zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4ZM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4ZM12 2c-2.7 0-3 0-4.1.1-1 0-1.8.2-2.4.5-.7.3-1.2.6-1.8 1.2-.6.6-.9 1.1-1.2 1.8-.3.6-.4 1.4-.5 2.4C2 9 2 9.3 2 12s0 3 .1 4.1c0 1 .2 1.8.5 2.4.3.7.6 1.2 1.2 1.8.6.6 1.1.9 1.8 1.2.6.3 1.4.4 2.4.5H12c2.7 0 3 0 4.1-.1 1 0 1.8-.2 2.4-.5.7-.3 1.2-.6 1.8-1.2.6-.6.9-1.1 1.2-1.8.3-.6.4-1.4.5-2.4V12c0-2.7 0-3-.1-4.1 0-1-.2-1.8-.5-2.4-.3-.7-.6-1.2-1.2-1.8-.6-.6-1.1-.9-1.8-1.2-.6-.3-1.4-.4-2.4-.5H12Zm0 1.8h4c.9 0 1.4.2 1.8.3.4.2.7.4 1.1.7.3.3.5.6.7 1.1.1.3.3.8.3 1.8V16c0 .9-.2 1.4-.3 1.8-.2.4-.4.7-.7 1.1-.3.3-.6.5-1.1.7-.3.1-.8.3-1.8.3H8c-.9 0-1.4-.2-1.8-.3-.4-.2-.7-.4-1.1-.7-.3-.3-.5-.6-.7-1.1-.1-.3-.3-.8-.3-1.8V8c0-.9.2-1.4.3-1.8.2-.4.4-.7.7-1.1.3-.3.6-.5 1.1-.7.3-.1.8-.3 1.8-.3h4Z"/></svg>Instagram</a>
+</div>
+<div class="fine">Los precios pueden modificarse sin previo aviso.<span id="ilus"> Imágenes ilustrativas.</span></div>
+<div>Hijos del Mar · Balneario San Antonio · Miramar</div>
+</footer>
+<dialog id="zoom"><button class="close" aria-label="Cerrar">×</button><figure><img id="zimg" alt=""><figcaption><div class="row"><strong class="name" id="zname"></strong><span class="price" id="zprice"></span></div><div class="desc" id="zdesc"></div><small>Imagen ilustrativa</small></figcaption></figure></dialog>
 <script>
+/* Para editar la carta: cada plato es ["Nombre","Descripción",precio,"foto.webp"].
+   La foto es opcional: se guarda en la carpeta fotos/ y se escribe solo el nombre del archivo. */
 const MENU_DATA = [
 {"cat":"Entradas","items":[["Rabas","",26000],["Cornalitos","",22000],["Calamaretti","",25000],["Papas fritas","",15000],["Nuggets de pollo","",18000],["Aros de cebolla","",18000],["Muzzarella sticks","",15000]]},
 {"cat":"Nuestras papas","items":[["Pipeline","Crema, verdeo y panceta",19000],["Playa","Cheddar",19000],["Lanikai","Huevo revuelto",19000]]},
@@ -35,6 +102,36 @@ const MENU_DATA = [
 {"cat":"Delicias de mar","items":[["Porción de torta","",8500],["Tostados de miga o árabe","",10000],["Medialunas","",1500],["Medialuna con jamón y queso","",3000],["Açaí","Cereal, miel y frutas",12000],["Alfajor","",3500],["Merienda para dos","2 infusiones, 2 exprimidos de naranja, 1 porción de torta, 2 medialunas y 1 tostado",32000],["Brunch · Opción 1 (2 personas)","2 infusiones, 2 exprimidos de naranja, tostadas de pan integral casero, huevos revueltos, palta, panceta y 2 medialunas con jamón y queso",35000]]},
 {"cat":"Bebidas","items":[["Limonada","Jengibre y menta o frutos rojos",7500],["Limonada rosa","Vodka, limón y arándanos",12000],["Spritz de maracuyá","",6500],["Agua mineral con o sin gas","",4000],["Gaseosas","",4000],["Jugos exprimidos","",6000],["Jugos naturales","",6000],["Corona 330 cc","",6000],["Corona 710 cc","",9000],["Stella Artois 1 litro","",12000],["Heineken 1 litro","",15000],["Miller 1 litro","",13000]]}
 ];
-const money=n=>n==null?"Consultar":"$"+new Intl.NumberFormat("es-AR").format(n);const slug=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/(^-|-$)/g,"");const menu=document.getElementById("menu"),nav=document.getElementById("nav"),search=document.getElementById("buscar");function render(query=""){menu.innerHTML="";let count=0;MENU_DATA.forEach(section=>{const items=section.items.filter(i=>(section.cat+" "+i.join(" ")).toLowerCase().includes(query.toLowerCase()));if(!items.length)return;count+=items.length;const el=document.createElement("section");el.className="menu-section";el.id=slug(section.cat);el.innerHTML=`<h2>${section.cat}</h2>${section.note?`<div class="note">${section.note}</div>`:""}`+items.map(i=>`<div class="item"><div class="row"><div class="name">${i[0]}</div><div class="price">${money(i[2])}</div></div>${i[1]?`<div class="desc">${i[1]}</div>`:""}</div>`).join("");menu.appendChild(el)});if(!count)menu.innerHTML='<div class="no-results">No encontramos resultados para esa búsqueda.</div>'}MENU_DATA.forEach(s=>{const a=document.createElement("a");a.href="#"+slug(s.cat);a.textContent=s.cat;nav.appendChild(a)});search.addEventListener("input",e=>render(e.target.value));render();
+const money=n=>n==null?"Consultar":"$"+new Intl.NumberFormat("es-AR").format(n);
+const slug=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/(^-|-$)/g,"");
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const fold=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+const menu=document.getElementById("menu"),nav=document.getElementById("nav"),search=document.getElementById("buscar");
+let flat=[];
+function render(q=""){
+  menu.innerHTML="";flat=[];let count=0;const qq=fold(q.trim());
+  MENU_DATA.forEach(sec=>{
+    const items=sec.items.filter(i=>fold(sec.cat+" "+i[0]+" "+(i[1]||"")).includes(qq));
+    if(!items.length)return;count+=items.length;
+    const el=document.createElement("section");el.className="menu-section";el.id=slug(sec.cat);
+    el.innerHTML=`<h2>${esc(sec.cat)}</h2>${sec.note?`<div class="note">${esc(sec.note)}</div>`:""}<div class="items">`+
+      items.map(i=>{const k=flat.push(i)-1;return `<div class="item">${i[3]?`<button class="thumb" data-k="${k}" aria-label="Ver foto de ${esc(i[0])}"><img src="fotos/${esc(i[3])}" alt="" loading="lazy"></button>`:""}<div class="info"><div class="row"><div class="name">${esc(i[0])}</div><div class="price">${money(i[2])}</div></div>${i[1]?`<div class="desc">${esc(i[1])}</div>`:""}</div></div>`}).join("")+`</div>`;
+    menu.appendChild(el)});
+  if(!count)menu.innerHTML='<div class="no-results">No encontramos resultados para esa búsqueda.</div>';
+  watch();
+}
+MENU_DATA.forEach(s=>{const a=document.createElement("a");a.href="#"+slug(s.cat);a.textContent=s.cat;nav.appendChild(a)});
+if(!MENU_DATA.some(s=>s.items.some(i=>i[3])))document.getElementById("ilus").remove();
+search.addEventListener("input",e=>render(e.target.value));
+const dlg=document.getElementById("zoom");
+menu.addEventListener("click",e=>{const b=e.target.closest(".thumb");if(!b)return;const i=flat[+b.dataset.k];
+  document.getElementById("zimg").src="fotos/"+i[3];document.getElementById("zname").textContent=i[0];
+  document.getElementById("zprice").textContent=money(i[2]);document.getElementById("zdesc").textContent=i[1]||"";dlg.showModal()});
+dlg.addEventListener("click",e=>{if(e.target===dlg||e.target.closest(".close"))dlg.close()});
+let io;function watch(){if(io)io.disconnect();io=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting){
+  nav.querySelectorAll("a").forEach(a=>{const on=a.getAttribute("href")==="#"+en.target.id;a.classList.toggle("on",on);
+  if(on)nav.scrollTo({left:a.offsetLeft-nav.clientWidth/2+a.clientWidth/2,behavior:"smooth"})})}})},{rootMargin:"-30% 0px -65% 0px"});
+  menu.querySelectorAll(".menu-section").forEach(s=>io.observe(s))}
+render();
 </script>
 </body></html>
