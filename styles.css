@@ -99,3 +99,7 @@ footer a{color:var(--sand);text-decoration:none;font-weight:700}
   .visit{padding:70px 20px}.map iframe{height:280px}
 }
 @media(max-width:390px){.brand{font-size:11px;letter-spacing:.1em}.nav-cta{font-size:10px;padding:9px 12px}.hero-actions,.visit-actions{display:grid}.button{width:100%}}
+
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:40;width:58px;height:58px;border-radius:50%;background:var(--wa);color:#fff;display:grid;place-items:center;box-shadow:0 10px 26px rgba(0,0,0,.28);transition:transform .2s}
+.wa-float:hover{transform:scale(1.06)}
+.wa-float svg{width:31px;height:31px;fill:currentColor}
