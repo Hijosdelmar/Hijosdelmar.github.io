@@ -49,7 +49,7 @@ img{max-width:100%}
 .section-heading>span{text-transform:uppercase;letter-spacing:.2em;font-size:12px;color:var(--sea);font-weight:700}
 .section-heading h2{margin-top:14px}
 .section-heading p{font-size:18px;color:var(--muted)}
-.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:1180px;margin:auto;padding:0 clamp(20px,5vw,72px)}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;max-width:1180px;margin:auto;padding:0 clamp(20px,5vw,72px)}
 .gallery figure{position:relative;margin:0;border-radius:22px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 12px 30px rgba(8,47,73,.12);background:var(--sand)}
 .gallery img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
 .gallery figure:hover img{transform:scale(1.04)}
